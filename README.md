@@ -476,6 +476,21 @@ The next step is to complete the country-level profiles and compare them in orde
 
 ---
 
+### 2026-12-09 — Two-Stage Predictive Modeling
+
+Added a new notebook documenting the development of the predictive modeling approach.
+
+The main experiment involved a two-stage model:
+
+1. **Classification:** Logistic Regression estimates the probability of positive wind electricity generation.
+2. **Regression:** Polynomial regression estimates generation conditional on positive production.
+
+The final prediction combines both stages to account for zero and positive generation values.
+
+This experiment represents an intermediate stage in the development of the project and provides a basis for evaluating the limitations of prediction-oriented approaches.
+
+---
+
 ### Previous Progress
 
 #### Data Preparation
