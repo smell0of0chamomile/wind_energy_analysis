@@ -19,21 +19,47 @@ The analysis is exploratory and focuses on statistical relationships rather than
 
 ---
 
+## Repository Structure
+
+The repository is organized into several directories, each containing materials related to a different part of the analytical workflow.
+
+```text
 wind_energy_analysis/
 │
 ├── data_for_analysis/
+│   └── Datasets used in the analysis
 │
 ├── excel_result/
+│   └── Preliminary exploration and Excel results
 │
 ├── power_bi/
+│   └── Power BI dashboard files
 │
 ├── results/
+│   └── Analysis outputs and results
 │
 ├── Wind_electricity_analysis.ipynb
+│   └── Initial exploratory and country-level analysis
 │
 ├── Wind_electricity_analysis_new_approach_of_ML.ipynb
+│   └── Experimental predictive modeling,
+│       including the two-stage model
 │
 └── README.md
+    └── Project overview, methodology, progress,
+        and documentation
+```
+
+### Main Components
+
+- **data_for_analysis/** — datasets collected and prepared for the investigation.
+- **excel_result/** — materials from preliminary exploratory analysis in Excel.
+- **power_bi/** — Power BI dashboard and related files.
+- **results/** — analytical outputs and results.
+- **Wind_electricity_analysis.ipynb** — the initial Python analysis notebook.
+- **Wind_electricity_analysis_new_approach_of_ML.ipynb** — experimental machine learning approaches, including the two-stage predictive model.
+
+The notebooks document different stages of the project's development. The analytical methodology is still evolving, so the repository structure and documentation may be updated as new stages are completed.
 
 ---
 
