@@ -19,6 +19,33 @@ The analysis is exploratory and focuses on statistical relationships rather than
 
 ---
 
+wind_energy_analysis/
+│
+├── data_for_analysis/
+│   └── Datasets used in the analysis
+│
+├── excel_result/
+│   └── Preliminary exploration and Excel results
+│
+├── power_bi/
+│   └── Power BI dashboard files
+│
+├── results/
+│   └── Analysis outputs and results
+│
+├── Wind_electricity_analysis.ipynb
+│   └── Initial exploratory and country-level analysis
+│
+├── Wind_electricity_analysis_new_approach_of_ML.ipynb
+│   └── Experimental predictive modeling,
+│       including the two-stage model
+│
+└── README.md
+    └── Project overview, methodology, progress,
+        and documentation
+
+---
+
 ## Research Approach
 
 The project follows a bottom-up analytical approach:
